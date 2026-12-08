@@ -2,12 +2,6 @@
 
 A data-driven football transfer value estimator. Search any active player, fetch their live stats from Transfermarkt, and get a predicted transfer fee across 10 leagues and both transfer windows.
 
-## Live Demo
-
-[transfer-scout.onrender.com](https://transfer-scout.onrender.com) *(update with your actual URL)*
-
----
-
 ## What it does
 
 - Search 8,800+ active football players by name
